@@ -1,0 +1,1 @@
+import{r as e}from"./useRouter-jReI_Skg.js";import{o as t}from"./index-C0l2p-22.js";var n=e(),r=()=>(0,n.jsx)(t,{});export{r as component};
